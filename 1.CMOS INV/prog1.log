@@ -1,0 +1,25 @@
+LTspice 24.1.6 for Windows
+Circuit: C:\Users\smsad\Downloads\VLSI-20261210T103942Z-1-001\VLSI\SOURCE CODE\1.CMOS INV\prog1.net
+Start Time: Thu Dec 10 16:13:02 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+C:\Users\smsad\Downloads\VLSI-20261210T103942Z-1-001\VLSI\SOURCE CODE\1.CMOS INV\prog1.net(6): Limiting rise time to 0.0005.
+
+V2 input NC_02 PULSE(0 5 0 0 0 5m 10m 100)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\smsad\Downloads\VLSI-20261210T103942Z-1-001\VLSI\SOURCE CODE\1.CMOS INV\prog1.net(6): Limiting fall time to 0.0005.
+
+V2 input NC_02 PULSE(0 5 0 0 0 5m 10m 100)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+WARNING: Node nc_02 is floating.
+
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.345 seconds.
+
+Files loaded:
+C:\Users\smsad\Downloads\VLSI-20261210T103942Z-1-001\VLSI\SOURCE CODE\1.CMOS INV\prog1.net
+C:\Users\smsad\AppData\Local\LTspice\lib\cmp\standard.mos
+
